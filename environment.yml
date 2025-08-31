@@ -1,0 +1,12 @@
+name: game_analysis
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - ipykernel=6.30.1=pyh3521513_0
+  - matplotlib=3.10.5=py310h5588dad_0
+  - numpy=2.0.1=py310h055cbcc_1
+  - pandas=2.3.2=py310ha5e6156_0
+  - scikit-learn=1.7.1=py310h3fbe716_0
+  - seaborn=0.13.2=hd8ed1ab_3
+  - xgboost=3.0.4=cuda129_pyh5c66634_0
